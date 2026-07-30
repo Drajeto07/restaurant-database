@@ -1,0 +1,29 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+packages/
+*.nupkg
+
+# SQL Server LocalDB data files - recreate locally with database/schema.sql
+*.mdf
+*.ldf
+*.ndf
+
+# Rider / VS Code (in case you switch editors)
+.idea/
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
